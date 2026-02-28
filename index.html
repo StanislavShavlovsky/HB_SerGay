@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Днём Весны, Сергей! 🎰</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="parallax-bg"></div>
+
+  <nav class="nav">
+    <div class="nav-content">
+      <span class="nav-logo">🎂 Сергей</span>
+      <ul class="nav-links">
+        <li><a href="#" data-section="hero">Главная</a></li>
+        <li><a href="#" data-section="about">О празднике</a></li>
+        <li><a href="#" data-section="wishes">Поздравления</a></li>
+        <li><a href="#" data-section="gallery">Сергей в кадре</a></li>
+        <li><a href="#" data-section="friends">От друзей</a></li>
+        <li><a href="#" data-section="rap-facts">Факты о рэпе</a></li>
+        <li><a href="#" data-section="gangster-vibe">Твой гангстерский вайб</a></li>
+        <li><a href="#" data-section="minigames">Мини-игры</a></li>
+        <li><a href="#" data-section="casino">Казино</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="siteBody">
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">С Днём Весны, <span>Сергей</span>!</h1>
+        <p class="hero-subtitle">1 марта — день, когда весна стучится в двери, а удача крутит барабаны</p>
+        <p class="hero-tagline">Рэп, слоты и только победа 🎤🎰</p>
+        <div class="scroll-indicator" data-section="about">↓</div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2 class="section-title">О празднике</h2>
+      <div class="card about-card">
+        <p class="card-content">
+          Первое марта в Беларуси — День весны. Для тебя это ещё и день, когда можно совместить любимое: 
+          рэп, казино и крутые эмоции. Этот сайт — интерактивное поздравление с твоим личным разделом казино. 
+          Крути слоты ниже — удача уже на твоей стороне!
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="wishes">
+      <h2 class="section-title">✨ Поздравления</h2>
+      <div class="wishes-grid">
+        <div class="wish-card">
+          <span class="wish-icon">🎤</span>
+          <h3>Рэп и ритм</h3>
+          <p>Пусть каждый бит будет твоим, а каждый куплет — хитом. С 1 марта!</p>
+        </div>
+        <div class="wish-card">
+          <span class="wish-icon">🎰</span>
+          <h3>Удача в слоты</h3>
+          <p>Пусть джекпоты приходят не только в казино, но и в жизни.</p>
+        </div>
+        <div class="wish-card">
+          <span class="wish-icon">🌸</span>
+          <h3>Весна в душе</h3>
+          <p>Тепло, радость и новые победы — с Днём весны, Сергей!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="gallery">
+      <h2 class="section-title">📸 Сергей в кадре</h2>
+      <p class="section-subtitle">Лучшие кадры — ты в главной роли</p>
+      <div class="sergey-gallery" id="sergeyGallery">
+        <div class="gallery-item"><img src="assets/5265066040574547780.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547781.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547782.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547783.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547784.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547785.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547786.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547787.jpg" alt="Сергей" /></div>
+        <div class="gallery-item"><img src="assets/5265066040574547788.jpg" alt="Сергей" /></div>
+      </div>
+      <div class="gallery-modal" id="galleryModal" aria-hidden="true">
+        <button type="button" class="gallery-modal-close" id="galleryModalClose">&times;</button>
+        <img class="gallery-modal-img" id="galleryModalImg" src="" alt="" />
+      </div>
+    </section>
+
+    <section class="section section-friends" id="friends">
+      <h2 class="section-title">💬 Поздравления от друзей</h2>
+      <p class="section-subtitle">Егор и Никита записали тебе пару слов — зацени</p>
+      <div class="friends-cards">
+        <article class="friend-card friend-card-egor">
+          <div class="friend-card-photo">
+            <img src="assets/Egor.jpg" alt="Егор" />
+          </div>
+          <div class="friend-card-body">
+            <h3 class="friend-card-name">Егор</h3>
+            <div class="friend-card-text">
+              <p>Дорогой, Сережа, по-твоему велению тебе оформили сайт, цени это, цени стаса, и меня тоже, желаю чтоб ты всё депнул и проиграл на этом сайте, и вдальнейшем инвестировал свои деньги в свои проекты и в нас. Хочу ещё сказать, чтоб поменьше от тебя шло негатива, чтоб радовался жизни и не впадал в трехнедельные депресси, и чтоб заводил знакомства с девочками, и в конечном нашел любовь всей своей жизни, сиди поменьше в компе, меньше бухай и кури, веди здоровый образ жизни, учись развивайся и всё этом духе. Советую следовать этим рекомендациям, чтоб не стать скуфом. Говорю тебе это все от чистого сердца, без негатива. Забыл ещё добавить, что я хочу чтоб ты дожил не до 30, а хотяб до 70+. Гэнг бэнг, гандэм, вообщем, поздравляю с днем рождения.</p>
+            </div>
+          </div>
+        </article>
+        <article class="friend-card friend-card-nikita">
+          <div class="friend-card-photo">
+            <img src="assets/Nikita.jpg" alt="Никита" />
+          </div>
+          <div class="friend-card-body">
+            <h3 class="friend-card-name">Никита</h3>
+            <p class="friend-card-sub">Поздравил голосом — нажми play</p>
+            <div class="friend-audio-wrap">
+              <audio controls preload="metadata" class="friend-audio" src="assets/nikita%20pozdr.ogg">
+                Ваш браузер не поддерживает аудио. <a href="assets/nikita%20pozdr.ogg">Скачать</a>
+              </audio>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="rap-facts">
+      <h2 class="section-title">🎤 Факты о рэпе и рэперах</h2>
+      <p class="section-subtitle">Знаешь ли ты это про хип-хоп?</p>
+      <div class="rap-facts-grid">
+        <div class="rap-fact-card">
+          <span class="rap-fact-icon">📀</span>
+          <h3>Откуда «рэп»</h3>
+          <p>Слово «rap» — от английского to rap (стучать, говорить резко). В 70-х в Нью-Йорке так называли рифмованную читку под бит.</p>
+        </div>
+        <div class="rap-fact-card">
+          <span class="rap-fact-icon">🏆</span>
+          <h3>Первая грамми рэперам</h3>
+          <p>Первая «Грэмми» в категории «Лучший рэп-исполнение» вручена в 1989 году дуэту DJ Jazzy Jeff & The Fresh Prince (Уилл Смит).</p>
+        </div>
+        <div class="rap-fact-card">
+          <span class="rap-fact-icon">🔥</span>
+          <h3>Битбокс</h3>
+          <p>Битбокс — искусство имитации драм-машины и перкуссии голосом. Зародился в 80-х как часть хип-хоп культуры.</p>
+        </div>
+        <div class="rap-fact-card">
+          <span class="rap-fact-icon">💎</span>
+          <h3>Бриллианты на зубах</h3>
+          <p>Grillz (накладки с драгметаллами и камнями) популяризовали рэперы в 80-х. Nelly и другие сделали их хитом 2000-х.</p>
+        </div>
+        <div class="rap-fact-card">
+          <span class="rap-fact-icon">🎙️</span>
+          <h3>Фристайл</h3>
+          <p>Настоящий фристайл — импровизация без заготовок. Многие «фристайлы» в клипах и на баттлах пишут заранее.</p>
+        </div>
+        <div class="rap-fact-card">
+          <span class="rap-fact-icon">🌍</span>
+          <h3>Рэп по-русски</h3>
+          <p>Русский рэп как жанр оформился в конце 80-х — начале 90-х. «Мальчик хочет в Тамбов», «Репетитор» — одни из первых хитов.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gangster-vibe">
+      <h2 class="section-title">🕶️ Твой гангстерский вайб</h2>
+      <p class="section-subtitle">Статус, стиль и кодекс района</p>
+      <div class="gangster-vibe-grid">
+        <div class="gangster-vibe-card">
+          <span class="gangster-vibe-icon">💼</span>
+          <h3>Кодекс улиц</h3>
+          <p>Держи слово, уважай своих и не паникуй под давлением — это всегда в моде.</p>
+        </div>
+        <div class="gangster-vibe-card">
+          <span class="gangster-vibe-icon">🚬</span>
+          <h3>Стиль босса</h3>
+          <p>Темные очки, спокойный взгляд и уверенный шаг — аура решает не меньше, чем деньги.</p>
+        </div>
+        <div class="gangster-vibe-card">
+          <span class="gangster-vibe-icon">🎧</span>
+          <h3>Саунд района</h3>
+          <p>Грубый бас, плотный бит и честные строчки — именно так звучит твой вайб.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-minigames" id="minigames">
+      <h2 class="section-title">🎮 Мини-игры</h2>
+      <p class="section-subtitle">Уже реально играем, а не просто кликаем</p>
+      <div class="minigames-grid">
+        <div class="minigame-card card">
+          <h3 class="minigame-title">⚡ Тест реакции</h3>
+          <p class="minigame-desc">Нажми «Старт», дождись сигнала и тапни как можно быстрее.</p>
+          <div class="reaction-game">
+            <p class="reaction-status" id="reactionStatus">Готов?</p>
+            <button type="button" class="minigame-btn" id="reactionStartBtn">Старт</button>
+            <button type="button" class="minigame-btn minigame-btn-alt" id="reactionTapBtn" disabled>ЖМИ!</button>
+          </div>
+        </div>
+        <div class="minigame-card card">
+          <h3 class="minigame-title">🧠 Память района</h3>
+          <p class="minigame-desc">Открой пары одинаковых карточек за минимум ходов.</p>
+          <div class="memory-game">
+            <div class="memory-grid" id="memoryGrid"></div>
+            <p class="memory-meta">Ходы: <span id="memoryMoves">0</span></p>
+            <button type="button" class="minigame-btn" id="memoryResetBtn">Новая партия</button>
+          </div>
+        </div>
+        <div class="minigame-card card">
+          <h3 class="minigame-title">🔐 Взлом сейфа</h3>
+          <p class="minigame-desc">Угадай 3-значный код. Подсказка: сколько цифр совпало.</p>
+          <div class="safe-game">
+            <p class="safe-attempts">Попытки: <span id="safeAttempts">0</span></p>
+            <div class="safe-controls">
+              <input id="safeGuessInput" class="safe-input" type="text" maxlength="3" inputmode="numeric" placeholder="000" />
+              <button type="button" class="minigame-btn" id="safeGuessBtn">Проверить</button>
+            </div>
+            <p class="safe-hint" id="safeHint">Введи код и жми «Проверить»</p>
+            <button type="button" class="minigame-btn minigame-btn-alt" id="safeResetBtn">Новый сейф</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-casino" id="casino">
+      <h2 class="section-title">🎰 Казино</h2>
+      <p class="section-subtitle">Крути слоты — удача на твоей стороне</p>
+      <div class="casino-scene card">
+        <div class="casino-panel">
+          <div class="casino-panel-row casino-panel-top">
+            <div class="casino-balance-block">
+              <span class="casino-label">Баланс</span>
+              <span class="casino-balance" id="balance">2,05 BYN</span>
+            </div>
+            <button type="button" class="casino-deposit-btn" id="depositBtn">
+              <span class="casino-deposit-icon">💳</span>
+              <span>Пополнить</span>
+            </button>
+          </div>
+          <div class="casino-panel-row casino-panel-bet">
+            <span class="casino-label">Ставка</span>
+            <div class="casino-bet-controls">
+              <button type="button" class="casino-bet-btn" data-dir="-" aria-label="Уменьшить ставку">−</button>
+              <span class="casino-bet-value" id="currentBet">0,10</span>
+              <button type="button" class="casino-bet-btn" data-dir="+" aria-label="Увеличить ставку">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="slot-machine">
+          <div class="slot-frame">
+            <div class="reels-container">
+              <div class="reels" id="reels"></div>
+            </div>
+          </div>
+          <div class="slot-actions">
+            <button type="button" class="slot-spin-btn" id="spinBtn">Крутить</button>
+            <button type="button" class="slot-info-btn" id="paytableBtn" title="Таблица выплат">ℹ</button>
+          </div>
+        </div>
+
+        <div class="casino-result" id="casinoResult">
+          <span class="casino-result-text" id="casinoResultText">Сделайте ставку и нажмите «Крутить»</span>
+        </div>
+
+        <div class="slot-message" id="slotMessage">
+          <p class="slot-message-text" id="slotMessageText"></p>
+          <p class="slot-message-date">1 марта — с Днём Весны!</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="confetti" id="confetti"></div>
+
+  <!-- Modal: Paytable -->
+  <div class="modal" id="paytableModal">
+    <div class="modal-content modal-paytable">
+      <button type="button" class="modal-close" id="paytableClose">&times;</button>
+      <h3>Таблица выплат (за линию)</h3>
+      <div class="paytable-list" id="paytableList"></div>
+    </div>
+  </div>
+
+  <script src="slot-engine.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
